@@ -29,7 +29,7 @@ It runs on a standard CPU; no GPU is needed.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/scCoGI.git
+git clone https://github.com/Aakifah09/scCoGI.git
 cd scCoGI
 pip install .
 ```
