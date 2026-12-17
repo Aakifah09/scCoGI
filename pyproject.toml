@@ -7,7 +7,7 @@ name = "sccogi"
 version = "1.0.0"
 description = "scCoGI: confidence-weighted count representation and graph refinement for clustering scRNA-seq data"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 license = {text = "MIT"}
 authors = [{name = "Aakifah Minhaj"}, {name = "Mili Mohan"}]
 keywords = ["single-cell", "scRNA-seq", "clustering", "autoencoder", "graph neural network", "Leiden"]

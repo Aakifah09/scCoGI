@@ -1,9 +1,12 @@
-numpy
-pandas
-scipy
-scikit-learn
-scanpy>=1.10
-torch
-python-igraph
-leidenalg
-h5py
+# Exact versions used for the paper (Python 3.9.25, CPU only).
+# Install with: pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0
+scanpy==1.10.3
+anndata==0.10.8
+numpy==1.23.5
+scipy==1.13.1
+pandas==2.3.3
+scikit-learn==1.6.1
+igraph==0.11.9
+leidenalg==0.10.2
+h5py==3.14.0

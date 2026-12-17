@@ -1,4 +1,4 @@
-﻿# scCoGI
+# scCoGI
 
 **scCoGI: Confidence-Weighted Count Representation and Graph Refinement for Clustering of Single-Cell RNA-seq Data**
 
@@ -24,7 +24,7 @@ It runs on a standard CPU; no GPU is needed.
 | | Confidence weights | c = ½(reconstruction rank + neighbourhood-stability rank), w = 0.25 + 0.75c; updated every 10 epochs after a 30-epoch warm-up |
 | Graph | kNN graph | k = 15, self-tuning Gaussian weights exp(−d² / (σᵢσⱼ)), σ = distance to the 7th neighbour |
 | | GCN refinement | 2-layer GCN (32–64–32) trained by link prediction; edge weight w′ = w · p |
-| Clustering | Leiden | resolution bisected in [0.01, 10] to give exactly K clusters |
+| Clustering | Leiden | resolution bisected in [0.01, 10] until K clusters are found (at most 40 steps; closest result kept) |
 
 ## Installation
 
@@ -34,7 +34,7 @@ cd scCoGI
 pip install .
 ```
 
-Python 3.8 or later. Dependencies: numpy, pandas, scipy, scikit-learn, scanpy, torch, python-igraph, leidenalg and h5py (see `requirements.txt`). Install PyTorch first from [pytorch.org](https://pytorch.org) if you want a specific CPU or CUDA build.
+Python 3.9 or later (3.10+ recommended). Dependencies: numpy, pandas, scipy, scikit-learn, scanpy, torch, python-igraph, leidenalg and h5py (exact versions used for the paper are pinned in `requirements.txt`). Install PyTorch first from [pytorch.org](https://pytorch.org) if you want a specific CPU or CUDA build.
 
 ## Usage
 
@@ -103,13 +103,20 @@ pip install pytest
 pytest tests
 ```
 
+## Authors
+
+- Aakifah Minhaj ([@Aakifah09](https://github.com/Aakifah09))
+- Mili Mohan
+
+Supervisor: Dr. Hussain Chaudhary, Department of Computer Science, BITS Pilani, Dubai Campus.
+
 ## Citation
 
 If you use scCoGI, please cite:
 
 ```
 A. Minhaj, M. Mohan, and H. Chaudhary, "scCoGI: Confidence-Weighted Count Representation
-and Graph Refinement for Clustering of Single-Cell RNA-seq Data," 2026.
+and Graph Refinement for Clustering of Single-Cell RNA-seq Data," preprint, 2026.
 ```
 
 ## License

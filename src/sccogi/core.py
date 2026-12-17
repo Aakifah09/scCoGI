@@ -47,6 +47,8 @@ def preprocess(X, cfg, y=None):
     """Returns Xlog (normalised log1p data of the HVGs, encoder input), Xcnt (raw counts of the same
     cells and genes, ZINB target) and the kept cell indices (and y restricted to them, if given)."""
     import scanpy as sc
+    if hasattr(X, "toarray"):                                      # SciPy sparse input
+        X = X.toarray()
     X = np.maximum(np.nan_to_num(np.asarray(X, dtype=np.float32)), 0)
     if X.max() < 30 and not np.allclose(X, np.round(X)):         # input is already log-scale
         X = np.expm1(X)
