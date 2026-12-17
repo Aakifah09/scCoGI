@@ -106,7 +106,7 @@ pytest tests
 ## Authors
 
 - Aakifah Minhaj ([@Aakifah09](https://github.com/Aakifah09))
-- Mili Mohan
+- Mili Mohan ([@milimohan18](https://github.com/milimohan18))
 
 Supervisor: Dr. Hussain Chaudhary, Department of Computer Science, BITS Pilani, Dubai Campus.
 
