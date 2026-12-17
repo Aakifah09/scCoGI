@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sccogi"
+version = "1.0.0"
+description = "scCoGI: confidence-weighted count representation and graph refinement for clustering scRNA-seq data"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Aakifah Minhaj"}, {name = "Mili Mohan"}]
+keywords = ["single-cell", "scRNA-seq", "clustering", "autoencoder", "graph neural network", "Leiden"]
+dependencies = [
+    "numpy", "pandas", "scipy", "scikit-learn", "scanpy>=1.10", "torch",
+    "python-igraph", "leidenalg", "h5py",
+]
+
+[project.scripts]
+sccogi = "sccogi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

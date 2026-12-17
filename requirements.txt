@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+scanpy>=1.10
+torch
+python-igraph
+leidenalg
+h5py
